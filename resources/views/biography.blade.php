@@ -116,13 +116,14 @@
             <span class="nav-link active" id="homeLink">Home</span>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="https://pockkky.github.io/Personal-Info/" data-link="page1">Portfolio</a>
+            <a class="nav-link" href="https://pockkky.github.io/Personal-Info/" data-link="page1">Edwardo</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="https://rheythegreat12345.github.io/rhey-portfolio" data-link="page2">Page 2</a>
+            <a class="nav-link" href="https://rheythegreat12345.github.io/rhey-portfolio" data-link="page2">Rhey</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="page3.html" data-link="page3">Page 3</a>
+            <a class="nav-link" href="page3.html" data-link="page3">Gen rev
+            </a>
           </li>
         </ul>
       </div>
